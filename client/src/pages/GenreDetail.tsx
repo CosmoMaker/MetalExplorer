@@ -29,6 +29,9 @@ export default function GenreDetail() {
           {/* Subcategories if available */}
           {genre.subcategories && genre.subcategories.length > 0 && (
             <section>
+              <h2 className="text-xl font-semibold text-foreground mb-3">
+                Sub-Categories
+              </h2>
               <div className="space-y-3">
                 {genre.subcategories.map((subcategory) => (
                   <SubcategoryButton
