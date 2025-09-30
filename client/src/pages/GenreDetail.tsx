@@ -26,24 +26,6 @@ export default function GenreDetail() {
       
       <main className="flex-1 overflow-y-auto p-4">
         <div className="max-w-md mx-auto space-y-6">
-          {/* Subcategories if available */}
-          {genre.subcategories && genre.subcategories.length > 0 && (
-            <section>
-              <h2 className="text-xl font-semibold text-foreground mb-3">
-                Sub-Categories
-              </h2>
-              <div className="space-y-3">
-                {genre.subcategories.map((subcategory) => (
-                  <SubcategoryButton
-                    key={subcategory.name}
-                    name={subcategory.name}
-                    description={subcategory.description}
-                  />
-                ))}
-              </div>
-            </section>
-          )}
-
           {/* Description */}
           <section>
             <p className="text-foreground leading-relaxed">
@@ -68,6 +50,24 @@ export default function GenreDetail() {
               ))}
             </ul>
           </section>
+
+          {/* Subcategories if available */}
+          {genre.subcategories && genre.subcategories.length > 0 && (
+            <section>
+              <h2 className="text-xl font-semibold text-foreground mb-3">
+                Sub-Categories
+              </h2>
+              <div className="space-y-3">
+                {genre.subcategories.map((subcategory) => (
+                  <SubcategoryButton
+                    key={subcategory.name}
+                    name={subcategory.name}
+                    description={subcategory.description}
+                  />
+                ))}
+              </div>
+            </section>
+          )}
 
           {/* Notable Bands */}
           <section className="pb-4">
